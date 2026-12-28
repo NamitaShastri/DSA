@@ -6,5 +6,4 @@ void printUsingAddress() {
     // code here
     addr = &a;
     printf("%d", *addr);
-    
 }
